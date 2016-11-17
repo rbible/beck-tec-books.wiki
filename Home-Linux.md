@@ -1,1 +1,1 @@
-* Group and User
+* [Group and User](https://github.com/rbible/beck-tec-books/wiki/Home-Linux-Group-and-User)
