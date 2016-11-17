@@ -1,1 +1,1 @@
-* Linux
+* [Linux](https://github.com/rbible/beck-tec-books/wiki/Linux)
