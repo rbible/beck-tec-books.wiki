@@ -1,1 +1,1 @@
--beck
+> [beck-tec-books](https://github.com/rbible/beck-tec-books/wiki)
