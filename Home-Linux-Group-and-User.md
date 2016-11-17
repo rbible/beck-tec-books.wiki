@@ -12,3 +12,4 @@
 ***
 
 * `passwd username`
+* `chage -E 2005-12-31 username`  set un effect date
