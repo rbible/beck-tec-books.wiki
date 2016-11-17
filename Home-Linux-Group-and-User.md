@@ -4,7 +4,7 @@
 
 ***
 
-* `useradd -c "Name Surname " -g admin -d /home/username-s /bin/bash username`
+* `useradd -c "Name Surname " -g admin -d /home/username -s /bin/bash username`
 * `useradd username`
 * `usermod -c "User FTP" -g system -d /ftp/username -s /bin/nologin username`
 * `userdel -r username`
